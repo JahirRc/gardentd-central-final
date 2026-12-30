@@ -471,7 +471,7 @@ export default function Calculator() {
             <button onClick={() => copyTradeText("text")} title="Copy trade text" className="calc-button toolbar-button">
               <ToolbarIcon name="copy" copied={copiedFlash === "text"} />
             </button>
-            <button onClick={() => copyTradeText("discord")} title="Copy trade text for Discord" className="calc-button toolbar-button">
+            <button style={{ display: "none" }} onClick={() => copyTradeText("discord")} title="Copy trade text for Discord" className="calc-button toolbar-button">
               <ToolbarIcon name="chat" copied={copiedFlash === "discord"} />
             </button>
             <button onClick={copyOffer} title="Copy offer link" disabled={leftUnits.length === 0 && rightUnits.length === 0} className="calc-button toolbar-button">

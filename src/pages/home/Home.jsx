@@ -140,7 +140,7 @@ function GameCard({ universeId, title, gameUrl }) {
         if (stats.data?.[0]) {
           const g = stats.data[0];
           setData({
-            name: g.name || title,
+            name: g.sourceName || g.name || title,
             active: g.playing.toLocaleString(),
             visits: g.visits >= 1e6 ? (g.visits / 1e6).toFixed(1) + "M" : (g.visits / 1e3).toFixed(1) + "K",
             imageUrl: thumb.data?.[0]?.imageUrl || "",
@@ -187,7 +187,7 @@ function LatestEventCard({ universeId }) {
     (async () => {
       try {
         const apiUrl = `https://apis.rotunnel.com/virtual-events/v1/universes/${universeId}/virtual-events?limit=100&sortOrder=Desc`;
-        const res = await fetch(apiUrl);
+        const res = await fetch(apiUrl, { headers: { "Accept-Language": "en-US" } });
         const json = await res.json();
         
         const eventData = json.data || [];
@@ -278,7 +278,7 @@ function LatestEventCard({ universeId }) {
   return (
     <a 
       className="home-event-card" 
-      href={`https://www.roblox.com/es/events/${event.id}`} 
+      href={`https://www.roblox.com/events/${event.id}`} 
       target="_blank" 
       rel="noopener noreferrer"
     >
@@ -355,7 +355,7 @@ export default function Home() {
         <GameCard
           title="GARDEN TOWER DEFENSE"
           universeId="7703614594"
-          gameUrl="https://www.roblox.com/es/games/108533757090220/Garden-Tower-Defense"
+          gameUrl="https://www.roblox.com/games/108533757090220/Garden-Tower-Defense"
         />
         <LatestEventCard universeId="7703614594" />
       </div>
@@ -365,7 +365,7 @@ export default function Home() {
           {subLink("/calculator", "W/F/L CALCULATOR")}
           {subLink("/year-review", "YEAR REVIEW")}
         </AccordionSection>
-        <DirectInfoSection title="Game Group" accent="yellow" description="Join the official group on Roblox to claim exclusive in-game rewards and stay connected with the game updates." href="https://www.roblox.com/es/communities/35989084/Garden-Defenders#!/about" />
+        <DirectInfoSection title="Game Group" accent="yellow" description="Join the official group on Roblox to claim exclusive in-game rewards and stay connected with the game updates." href="https://www.roblox.com/communities/35989084/Garden-Defenders#!/about" />
         <DirectInfoSection title="Discord Server" accent="blurple" description="Connect with thousands of other players. Join our official Discord to find trading partners, participate in giveaways and get game support." href="https://discord.com/invite/garden-td" />
       </div>
     </div>
