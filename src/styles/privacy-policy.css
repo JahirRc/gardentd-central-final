@@ -1,0 +1,319 @@
+@keyframes privacySlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+:where(.privacy-root) *,
+:where(.privacy-root) *::before,
+:where(.privacy-root) *::after {
+  box-sizing: border-box;
+}
+
+.privacy-root {
+  --bg-color: #2c3e50;
+  --card-bg: #34495e;
+  --section-bg-dark: #22303e;
+  --surface-dark: #1a252f;
+  --panel-bg: rgba(10, 16, 24, 0.6);
+  --text-color: #ecf0f1;
+  --text-muted: #9aa8b4;
+  --header-color: #f39c12;
+  --highlight-color: #2ecc71;
+  --h1-color: #468cd3;
+  --down-color: #e74c3c;
+  --gold: #fbbf24;
+
+  width: 100%;
+  color: var(--text-color);
+}
+
+.privacy-root .privacy-page {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 20px 10px 40px;
+  animation: privacySlideUp 0.4s ease backwards;
+}
+
+.privacy-root .privacy-section {
+  padding: 15px;
+  border: 2px solid var(--accent, var(--h1-color));
+  border-radius: 10px;
+  background-color: rgba(10, 16, 24, 0.6);
+  scroll-margin-top: 16px;
+}
+
+.privacy-root .privacy-header {
+  text-align: center;
+}
+
+.privacy-root .privacy-title {
+  margin: 0;
+  color: var(--header-color);
+  font-size: clamp(1.6rem, 6vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.privacy-root .privacy-tagline {
+  margin: 6px 0 16px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.privacy-root .privacy-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.privacy-root .privacy-stat-box {
+  padding: 10px;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 4px solid var(--stat-color);
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.privacy-root .privacy-stat-label {
+  margin-bottom: 4px;
+  color: var(--text-muted);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.privacy-root .privacy-stat-val {
+  color: var(--stat-color);
+  font-size: 0.95rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.privacy-root .privacy-nav {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.privacy-root .privacy-nav-btn {
+  padding: 12px 6px;
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  background: rgba(10, 16, 24, 0.6);
+  color: var(--text-color);
+  font-family: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1.25;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: 0.2s;
+  touch-action: manipulation;
+}
+
+.privacy-root .privacy-nav-btn:hover {
+  background: var(--accent);
+  color: #0b1117;
+}
+
+.privacy-root .privacy-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px dashed rgba(255, 255, 255, 0.18);
+  color: var(--accent);
+  font-size: clamp(1.05rem, 3.5vw, 1.4rem);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.privacy-root .privacy-index {
+  flex-shrink: 0;
+  padding: 2px 8px;
+  border-radius: 5px;
+  background: var(--accent);
+  color: #0b1117;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+}
+
+.privacy-root .privacy-body-text {
+  margin: 0 0 12px;
+  color: #cfd8dc;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+.privacy-root .privacy-body-text:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-root .privacy-inline-link {
+  border-bottom: 2px solid rgba(52, 211, 153, 0.3);
+  color: #34d399;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.privacy-root .privacy-inline-link:hover {
+  border-bottom-color: #34d399;
+  color: #fff;
+}
+
+.privacy-root .privacy-feature {
+  padding: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  border-left: 6px solid var(--accent);
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.privacy-root .privacy-feature-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.privacy-root .privacy-badge {
+  padding: 4px 12px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #0b1117;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.privacy-root .privacy-highlight-text {
+  color: var(--accent);
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.privacy-root .privacy-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.privacy-root .privacy-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.08);
+  border-left: 6px solid var(--accent);
+  border-radius: 10px;
+  background: rgba(10, 16, 24, 0.6);
+}
+
+.privacy-root .privacy-list-bullet {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #0b1117;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.privacy-root .privacy-list-text {
+  min-width: 0;
+  color: #cfd8dc;
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.privacy-root .privacy-card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin: 0 0 12px;
+}
+
+.privacy-root .privacy-card {
+  padding: 14px;
+  border: 3px solid var(--card-color);
+  border-radius: 10px;
+  background: rgba(10, 16, 24, 0.6);
+  transition: filter 0.2s;
+}
+
+.privacy-root .privacy-card:hover {
+  filter: brightness(1.15);
+}
+
+.privacy-root .privacy-card-title {
+  margin: 0 0 8px;
+  color: var(--card-color);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.privacy-root .privacy-card-text {
+  margin: 0;
+  color: #cfd8dc;
+  font-size: 0.88rem;
+  font-weight: 500;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 600px) {
+  .privacy-root .privacy-stats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .privacy-root .privacy-nav {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .privacy-root .privacy-card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .privacy-root .privacy-section {
+    padding: 20px;
+  }
+}
+
+@media (min-width: 900px) {
+  .privacy-root .privacy-nav {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}

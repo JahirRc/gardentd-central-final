@@ -1,0 +1,105 @@
+@keyframes pixelLoad {
+  0%   { width: 0%; }
+  50%  { width: 70%; }
+  100% { width: 100%; }
+}
+@keyframes loaderShimmer {
+  0%   { background-position: -40px 0; }
+  100% { background-position: 40px 0; }
+}
+@keyframes loaderGlowGreen {
+  0%, 100% { box-shadow: 0 0 4px rgba(52, 211, 153, 0.3); }
+  50%      { box-shadow: 0 0 14px rgba(52, 211, 153, 0.8); }
+}
+@keyframes loaderGlowRed {
+  0%, 100% { box-shadow: 0 0 4px rgba(248, 113, 113, 0.3); }
+  50%      { box-shadow: 0 0 14px rgba(248, 113, 113, 0.8); }
+}
+@keyframes textPulse {
+  0%, 100% { opacity: 0.55; letter-spacing: 4px; }
+  50%      { opacity: 1;    letter-spacing: 5px; }
+}
+@keyframes dotsBlink {
+  0%   { content: ''; }
+  25%  { content: '.'; }
+  50%  { content: '..'; }
+  75%  { content: '...'; }
+  100% { content: ''; }
+}
+@keyframes loaderEnter {
+  from { opacity: 0; transform: translateY(10px) scale(0.96); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes scanline {
+  0%   { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.app-loading-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  gap: 20px;
+  animation: loaderEnter 0.4s ease-out both;
+}
+
+.app-loading-text, .app-loading-text-enemies {
+  font-size: 0.7rem;
+  letter-spacing: 4px;
+  color: #34d399;
+  font-weight: 900;
+  font-family: 'Source Code Pro', monospace;
+  animation: textPulse 1.6s ease-in-out infinite;
+}
+.app-loading-text::after,
+.app-loading-text-enemies::after {
+  content: '';
+  display: inline-block;
+  width: 1.5em;
+  text-align: left;
+  animation: dotsBlink 1.5s steps(1) infinite;
+}
+.app-loading-text-enemies { color: #f87171; }
+
+.pixel-loader {
+  width: 120px;
+  height: 2px;
+  background: #111;
+  border: 2px solid #333;
+  position: relative;
+  padding: 2px;
+  margin: 0 auto;
+  overflow: hidden;
+  box-sizing: content-box;
+  animation: loaderGlowGreen 1.5s ease-in-out infinite;
+}
+
+.pixel-loader-bar, .pixel-loader-bar-enemies {
+  height: 100%;
+  background-color: #34d399;
+  background-size: 40px 100%;
+  animation:
+    pixelLoad 1.5s infinite steps(10),
+    loaderShimmer 0.6s linear infinite;
+}
+.pixel-loader-bar-enemies { background-color: #f87171; }
+
+.pixel-loader:has(.pixel-loader-bar-enemies) {
+  animation-name: loaderGlowRed;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-loading-screen,
+  .app-loading-text,
+  .app-loading-text-enemies,
+  .pixel-loader,
+  .pixel-loader::after {
+    animation: none;
+  }
+  .pixel-loader-bar, .pixel-loader-bar-enemies {
+    animation: pixelLoad 1.5s infinite steps(10);
+  }
+}
