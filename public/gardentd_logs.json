@@ -85029,5 +85029,277 @@
       "demands": "10/10",
       "status": "Inflated"
     }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Earth Dragon",
+      "values": "2.95k+",
+      "demands": "7/10",
+      "status": "Fluctuating"
+    },
+    "updatedData": {
+      "texts": "Earth Dragon",
+      "values": "2.65k+",
+      "demands": "6/10",
+      "status": "Fluctuating"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Petriflora",
+      "values": "1.3k+",
+      "demands": "5/10",
+      "status": "Fluctuating"
+    },
+    "updatedData": {
+      "texts": "Petriflora",
+      "values": "1.6k+",
+      "demands": "5/10",
+      "status": "Fluctuating"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Terrawood",
+      "values": "1.15k+",
+      "demands": "3/10",
+      "status": "Slowly Dropping"
+    },
+    "updatedData": {
+      "texts": "Terrawood",
+      "values": "1k+",
+      "demands": "2/10",
+      "status": "Slowly Dropping"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Garden Fairy Well",
+      "values": "395+",
+      "demands": "5.5/10",
+      "status": "Unstable"
+    },
+    "updatedData": {
+      "texts": "Garden Fairy Well",
+      "values": "410+",
+      "demands": "4/10",
+      "status": "Unstable"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Aethervine",
+      "values": "480+",
+      "demands": "1/10",
+      "status": "Stable"
+    },
+    "updatedData": {
+      "texts": "Aethervine",
+      "values": "635+",
+      "demands": "2.5/10",
+      "status": "Stable"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Dual Bellflower",
+      "values": "1.95K+",
+      "demands": "5.5/10",
+      "status": "Fluctuating"
+    },
+    "updatedData": {
+      "texts": "Dual Bellflower",
+      "values": "2.15K+",
+      "demands": "5/10",
+      "status": "Unstable"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Cranberry Bush",
+      "values": "N/A",
+      "demands": "N/A",
+      "status": "N/A"
+    },
+    "updatedData": {
+      "texts": "Cranberry Bush",
+      "values": "890+",
+      "demands": "2/10",
+      "status": "Fluctuating"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Frostfang Root",
+      "values": "54k+",
+      "demands": "6/10",
+      "status": "Dropping"
+    },
+    "updatedData": {
+      "texts": "Frostfang Root",
+      "values": "47.5k+",
+      "demands": "3.5/10",
+      "status": "Dropping"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Subzero Stem",
+      "values": "11.6k+",
+      "demands": "6.5/10",
+      "status": "Fluctuating"
+    },
+    "updatedData": {
+      "texts": "Subzero Stem",
+      "values": "11.35k+",
+      "demands": "6.5/10",
+      "status": "Fluctuating"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Holographic Clover",
+      "values": "22.55k+",
+      "demands": "8/10",
+      "status": "Unstable"
+    },
+    "updatedData": {
+      "texts": "Holographic Clover",
+      "values": "23.75k+",
+      "demands": "7.5/10",
+      "status": "Unstable"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Snowball",
+      "values": "530+",
+      "demands": "3/10",
+      "status": "Unstable"
+    },
+    "updatedData": {
+      "texts": "Snowball",
+      "values": "490+",
+      "demands": "1.5/10",
+      "status": "Unstable"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Chronorchid",
+      "values": "2.15k+",
+      "demands": "7/10",
+      "status": "Slowly Rising"
+    },
+    "updatedData": {
+      "texts": "Chronorchid",
+      "values": "2.35k+",
+      "demands": "6/10",
+      "status": "Slowly Rising"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Skeleton Flytrap",
+      "values": "1.35k+",
+      "demands": "3/10",
+      "status": "Fluctuating"
+    },
+    "updatedData": {
+      "texts": "Skeleton Flytrap",
+      "values": "1.2k+",
+      "demands": "3/10",
+      "status": "Fluctuating"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Cornucopia",
+      "values": "3.2k+",
+      "demands": "8/10",
+      "status": "Fluctuating"
+    },
+    "updatedData": {
+      "texts": "Cornucopia",
+      "values": "3.65k+",
+      "demands": "6.5/10",
+      "status": "Unstable"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Infectia",
+      "values": "43k+",
+      "demands": "9/10",
+      "status": "Slowly Rising"
+    },
+    "updatedData": {
+      "texts": "Infectia",
+      "values": "43.5k+",
+      "demands": "9.5/10",
+      "status": "Fluctuating"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Garden Dragon Keep",
+      "values": "11.35k+",
+      "demands": "10/10",
+      "status": "Rising"
+    },
+    "updatedData": {
+      "texts": "Garden Dragon Keep",
+      "values": "12.25k+",
+      "demands": "10/10",
+      "status": "Rising"
+    }
+  },
+  {
+    "editedBy": "F0ndsi",
+    "timestamp": "2027-01-01T00:44:08.992Z",
+    "previousData": {
+      "texts": "Beehive",
+      "values": "1.45k+",
+      "demands": "7/10",
+      "status": "Unstable"
+    },
+    "updatedData": {
+      "texts": "Beehive",
+      "values": "1.55k+",
+      "demands": "5.5/10",
+      "status": "Unstable"
+    }
   }
 ]

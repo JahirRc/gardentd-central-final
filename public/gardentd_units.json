@@ -356,12 +356,12 @@
       "main": "106740088971548",
       "backup": "1vDYjOJswTqsz9D4tgsq_CZYLKPaO0HSo"
     },
-    "values": "1.45k+",
-    "demands": "7/10",
+    "values": "1.55k+",
+    "demands": "5.5/10",
     "status": "Unstable",
     "rarity": "godly",
     "added_date": "2025-07-18T00:00:28",
-    "edited_date": "2026-12-02T00:39:21.685Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "bubblePlant",
@@ -1126,12 +1126,12 @@
       "main": "124009389011321",
       "backup": "1McDYbg2njpTemPrm-QpLWJopLtGB-zkV"
     },
-    "values": "2.95k+",
-    "demands": "7/10",
+    "values": "2.65k+",
+    "demands": "6/10",
     "status": "Fluctuating",
     "rarity": "exclusive",
     "added_date": "2025-08-24T00:00:04",
-    "edited_date": "2026-12-26T01:04:52.983Z"
+    "edited_date": "2027-01-01T00:44:08.991Z"
   },
   {
     "unitKey": "fisherman",
@@ -2470,12 +2470,12 @@
       "main": "107158603036280",
       "backup": "1vfkJxeO7krCd6zP_r3faITusrRoVfhhb"
     },
-    "values": "480+",
-    "demands": "1/10",
+    "values": "635+",
+    "demands": "2.5/10",
     "status": "Stable",
     "rarity": "exclusive",
     "added_date": "2025-10-25T12:03:08",
-    "edited_date": "2026-09-03T00:23:35.056Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "plantbuster",
@@ -2918,12 +2918,12 @@
       "main": "94812574438713",
       "backup": "1B7nb9qgN0evpncxwRZKNmhRKaReFNqMz"
     },
-    "values": "11.6k+",
+    "values": "11.35k+",
     "demands": "6.5/10",
     "status": "Fluctuating",
     "rarity": "godly",
     "added_date": "2025-12-06T12:52:46",
-    "edited_date": "2026-12-20T01:05:51.074Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "frostGolem",
@@ -3562,12 +3562,12 @@
       "main": "77583572647407",
       "backup": "1CiqEUVhMRvnhsZwAcRJMTuLkGQRMfmsE"
     },
-    "values": "22.55k+",
-    "demands": "8/10",
+    "values": "23.75k+",
+    "demands": "7.5/10",
     "status": "Unstable",
     "rarity": "exclusive",
     "added_date": "2026-02-28T11:41:53",
-    "edited_date": "2026-12-22T01:15:22.646Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "glassPlasmaPetal",
@@ -3744,12 +3744,12 @@
       "main": "103101907188846",
       "backup": "15sEv--_Mx3usJbJrlLvBhzq8o0Fe3Xji"
     },
-    "values": "43k+",
-    "demands": "9/10",
-    "status": "Slowly Rising",
+    "values": "43.5k+",
+    "demands": "9.5/10",
+    "status": "Fluctuating",
     "rarity": "exclusive",
     "added_date": "2026-03-21T11:44:04",
-    "edited_date": "2026-12-30T01:12:34.779Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "bronzeInfectia",
@@ -5522,12 +5522,12 @@
       "main": "95835636353416",
       "backup": "1en04sHDzzwi4bDwKS8MTYJ7Q88kFTTww"
     },
-    "values": "1.95K+",
-    "demands": "5.5/10",
-    "status": "Fluctuating",
+    "values": "2.15K+",
+    "demands": "5/10",
+    "status": "Unstable",
     "rarity": "exclusive",
     "added_date": "2026-08-01T13:36:50",
-    "edited_date": "2026-12-24T00:47:39.627Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "spiritwood",
@@ -5732,12 +5732,12 @@
       "main": "99799345352019",
       "backup": "17NZhlXrb1Gj8PAv72iIkhZR0qggBLnuX"
     },
-    "values": "11.35k+",
+    "values": "12.25k+",
     "demands": "10/10",
     "status": "Rising",
     "rarity": "exclusive",
     "added_date": "2026-09-05T13:37:00",
-    "edited_date": "2026-12-28T01:31:38.930Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "dreamshroom",
@@ -5760,12 +5760,12 @@
       "main": "129325353863866",
       "backup": "1KA9YKcAooN1H4bLqKtFRwmlZGoOVmu1t"
     },
-    "values": "395+",
-    "demands": "5.5/10",
+    "values": "410+",
+    "demands": "4/10",
     "status": "Unstable",
     "rarity": "godly",
     "added_date": "2026-09-05T13:37:02",
-    "edited_date": "2026-12-16T00:25:48.292Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "sorcerersStem",
@@ -5900,12 +5900,12 @@
       "main": "118292482279067",
       "backup": "1a3uw15roDNgXDhPpxH3ed9-J41QqHi1o"
     },
-    "values": "2.15k+",
-    "demands": "7/10",
+    "values": "2.35k+",
+    "demands": "6/10",
     "status": "Slowly Rising",
     "rarity": "exclusive",
     "added_date": "2026-09-26T13:37:07",
-    "edited_date": "2026-12-24T00:47:39.627Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "mortarfern",
@@ -6152,12 +6152,12 @@
       "main": "87277550828017",
       "backup": "1aFVlRe12ZzuNqn0TWoi6yYQiRTjLC1r6"
     },
-    "values": "1.3k+",
+    "values": "1.6k+",
     "demands": "5/10",
     "status": "Fluctuating",
     "rarity": "exclusive",
     "added_date": "2026-10-31T13:37:19",
-    "edited_date": "2026-12-24T00:47:39.627Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "Nullshade",
@@ -6194,12 +6194,12 @@
       "main": "106071895696955",
       "backup": "1WXZme1nwCGAe2nsqx95LAHQlQ77yv1jN"
     },
-    "values": "1.35k+",
+    "values": "1.2k+",
     "demands": "3/10",
     "status": "Fluctuating",
     "rarity": "exclusive",
     "added_date": "2026-11-07T13:37:21",
-    "edited_date": "2026-12-24T00:47:39.628Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "oracleBloom",
@@ -6292,12 +6292,12 @@
       "main": "86665473163054",
       "backup": "1zhShQTLFwkOKuWafaPTeg_Iu7LDwUTih"
     },
-    "values": "3.2k+",
-    "demands": "8/10",
-    "status": "Fluctuating",
+    "values": "3.65k+",
+    "demands": "6.5/10",
+    "status": "Unstable",
     "rarity": "exclusive",
     "added_date": "2026-11-21T13:37:22",
-    "edited_date": "2026-12-14T01:50:14.134Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "mirrorBloom",
@@ -6334,12 +6334,12 @@
       "main": "93626938944248",
       "backup": "1tksQ-XM04ZXwdAMimOp6AtV9RtHLI7Ik"
     },
-    "values": "1.15k+",
-    "demands": "3/10",
+    "values": "1k+",
+    "demands": "2/10",
     "status": "Slowly Dropping",
     "rarity": "exclusive",
     "added_date": "2026-12-05T13:37:23",
-    "edited_date": "2026-12-24T00:47:39.627Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "luminalily",
@@ -6432,12 +6432,12 @@
       "main": "104006914626448",
       "backup": "1IB6eIdYAyKbsmmKWbFmxZr-xVktSWZD5"
     },
-    "values": "54k+",
-    "demands": "6/10",
+    "values": "47.5k+",
+    "demands": "3.5/10",
     "status": "Dropping",
     "rarity": "godly",
     "added_date": "2026-12-12T13:37:29",
-    "edited_date": "2026-12-28T01:31:38.930Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "icedShatterbud",
@@ -6460,12 +6460,12 @@
       "main": "114540517799462",
       "backup": "1k5VGKc8BGBt5a9zjDeANzPs1QbPIvopR"
     },
-    "values": "530+",
-    "demands": "3/10",
+    "values": "490+",
+    "demands": "1.5/10",
     "status": "Unstable",
     "rarity": "godly",
     "added_date": "2026-12-12T13:37:31",
-    "edited_date": "2026-12-22T01:15:22.648Z"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "cryothorn",
@@ -6530,12 +6530,12 @@
       "main": "",
       "backup": "1hnqt8lY4bhH8Hi7KyUX1B6hJCnyeO_FP"
     },
-    "values": "N/A",
-    "demands": "N/A",
-    "status": "N/A",
+    "values": "890+",
+    "demands": "2/10",
+    "status": "Fluctuating",
     "rarity": "exclusive",
     "added_date": "2026-12-25T13:37:34",
-    "edited_date": "N/A"
+    "edited_date": "2027-01-01T00:44:08.992Z"
   },
   {
     "unitKey": "gnomeclaus",
